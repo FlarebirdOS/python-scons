@@ -1,6 +1,6 @@
 pkgname=python-scons
-pkgver=4.9.1
-pkgrel=1
+pkgver=4.10.0
+pkgrel=2
 pkgdesc="Extensible Python-based build utility"
 arch=('x86_64')
 url="https://scons.org"
@@ -15,8 +15,8 @@ makedepends=(
 )
 source=(git+ssh://git@github.com/scons/${pkgname#*-}.git#tag=${pkgver}
     https://downloads.sourceforge.net/project/scons/scons/${pkgver}/SCons-${pkgver}.tar.gz)
-sha256sums=(d2320fe74bef246d0f00655549a126c4f700eceda3f9d72073f4edd4eb1f1abd
-    e2d78aa56e4646e5dbaf50c0758c6d1e4b0418464d8d6d07a09beb6cf257538f)
+sha256sums=(9c0a1dded8a6ea5fe746a56b41b55b8f7fae3430dea2e15c9515b791de5ae5be
+    61e2fc42e0e2c750105d61f26cc1dfebcae9f4103d3dc0e9aeb373016b0d208c)
 
 build() {
     cd ${pkgname#*-}
